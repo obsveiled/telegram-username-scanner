@@ -3,24 +3,30 @@
 .env.*
 !.env.example
 
-# Runtime data
+# Telegram sessions and runtime data
+sessions/
+*.session
+*.session-journal
+scanner.db
 *.db
 *.sqlite
 *.sqlite3
-*.session
-*.session-journal
 *.log
-sessions/
+bot.log
 
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
 .venv/
 venv/
 env/
 ENV/
+.pytest_cache/
+.coverage
+htmlcov/
 
-# OS/editor
+# OS and editors
 .DS_Store
 Thumbs.db
 .vscode/
